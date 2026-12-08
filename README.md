@@ -6,10 +6,5 @@ I work on the business side of building things: what to make,
 who it's for, how to explain it, and how to get it shipped.
 Before payments: media, games, advertising, telecoms and design.
 
-## Here
+More at [sveinbj.org](https://sveinbj.org)
 
-To be added
-
-## Elsewhere
-
-[sveinbj.org](https://sveinbj.org)
